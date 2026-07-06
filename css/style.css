@@ -1,0 +1,333 @@
+@font-face {
+  font-family: "Permanent Marker";
+  src: url("../assets/fonts/permanent-marker.ttf") format("truetype");
+  font-display: swap;
+}
+@font-face {
+  font-family: "Caveat";
+  src: url("../assets/fonts/caveat.ttf") format("truetype");
+  font-weight: 400 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Patrick Hand";
+  src: url("../assets/fonts/patrick-hand.ttf") format("truetype");
+  font-display: swap;
+}
+
+:root {
+  --cream: #fdf6e8;
+  --kraft: #c9a876;
+  --ink: #2b2418;
+  --coral: #e8543e;
+  --teal: #2f9e8f;
+  --mustard: #f2b134;
+  --pink: #f0a6ca;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Patrick Hand", cursive;
+  color: var(--ink);
+  background-color: #8a6d4a;
+  background-image: url("../assets/img/corkboard.webp");
+  background-size: 500px;
+  background-repeat: repeat;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 12px 60px;
+  overflow-x: hidden;
+}
+
+.board {
+  position: relative;
+  width: 100%;
+  max-width: 480px;
+  background-color: var(--cream);
+  background-image: url("../assets/img/paper-texture.webp");
+  background-size: cover;
+  border-radius: 6px;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.45), 0 2px 0 rgba(255, 255, 255, 0.4) inset;
+  transform: rotate(-1deg);
+  padding: 36px 22px 30px;
+  overflow: hidden;
+}
+
+/* washi tape strips */
+.tape {
+  position: absolute;
+  height: 34px;
+  width: 110px;
+  opacity: 0.88;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+.tape--1 {
+  top: -14px;
+  left: -20px;
+  transform: rotate(-40deg);
+  background: repeating-linear-gradient(45deg, var(--teal), var(--teal) 10px, #38b3a2 10px, #38b3a2 20px);
+}
+.tape--2 {
+  top: -16px;
+  right: -24px;
+  transform: rotate(35deg);
+  background: repeating-linear-gradient(45deg, var(--pink), var(--pink) 10px, #f4bcd7 10px, #f4bcd7 20px);
+}
+.tape--3 {
+  bottom: 130px;
+  left: -22px;
+  width: 90px;
+  transform: rotate(-95deg);
+  background: repeating-linear-gradient(45deg, var(--mustard), var(--mustard) 10px, #f6c661 10px, #f6c661 20px);
+}
+
+.sticker-emoji {
+  position: absolute;
+  top: 8px;
+  right: 22px;
+  font-size: 2.1rem;
+  transform: rotate(12deg);
+}
+
+.title {
+  font-family: "Permanent Marker", cursive;
+  text-align: center;
+  font-size: 1.9rem;
+  line-height: 1.35;
+  margin: 6px 0 18px;
+  color: var(--coral);
+  text-shadow: 2px 2px 0 rgba(0, 0, 0, 0.08);
+}
+.title span {
+  display: block;
+  color: var(--ink);
+  font-size: 2.3rem;
+}
+
+.polaroid {
+  width: 210px;
+  margin: 0 auto 22px;
+  background: #fff;
+  padding: 12px 12px 34px;
+  box-shadow: 0 10px 18px rgba(0, 0, 0, 0.25);
+  transform: rotate(-4deg);
+}
+.polaroid__frame {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  background-image: url("../assets/img/torn-frame.webp");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.polaroid__frame svg {
+  width: 60%;
+  height: 60%;
+}
+.polaroid__caption {
+  font-family: "Caveat", cursive;
+  text-align: center;
+  font-size: 1.15rem;
+  margin-top: 8px;
+  color: var(--ink);
+}
+
+.detail-card {
+  position: relative;
+  background: #fffdf7;
+  padding: 22px 18px 26px;
+  margin: 26px 4px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+  transform: rotate(1.2deg);
+}
+.detail-card::before,
+.detail-card::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 10px;
+  background: repeating-linear-gradient(-45deg, transparent, transparent 6px, #fffdf7 6px, #fffdf7 12px), var(--cream);
+}
+.detail-card::before {
+  top: -5px;
+}
+.detail-card::after {
+  bottom: -5px;
+  transform: rotate(180deg);
+}
+
+.detail-row {
+  font-size: 1.15rem;
+  margin: 10px 0;
+  line-height: 1.5;
+}
+.detail-row strong {
+  font-family: "Permanent Marker", cursive;
+  font-size: 1.05rem;
+  color: var(--coral);
+}
+.addr {
+  display: block;
+  font-size: 0.95rem;
+  color: #5b503b;
+  margin-top: 2px;
+}
+
+.invitee-sticker {
+  width: fit-content;
+  margin: 0 auto 26px;
+  background: var(--mustard);
+  padding: 10px 20px;
+  border-radius: 40px 6px 40px 6px;
+  text-align: center;
+  transform: rotate(-2deg);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+.invitee-sticker span {
+  font-family: "Permanent Marker", cursive;
+  font-size: 1.2rem;
+  color: var(--ink);
+}
+
+.countdown {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 26px;
+}
+.countdown__box {
+  background: var(--ink);
+  color: var(--cream);
+  border-radius: 8px;
+  padding: 10px 6px;
+  min-width: 58px;
+  text-align: center;
+  transform: rotate(-1.5deg);
+}
+.countdown__box:nth-child(2) {
+  transform: rotate(1.5deg);
+}
+.countdown__box:nth-child(3) {
+  transform: rotate(-1deg);
+}
+.countdown__box:nth-child(4) {
+  transform: rotate(1deg);
+}
+.countdown__num {
+  font-family: "Permanent Marker", cursive;
+  font-size: 1.4rem;
+  display: block;
+}
+.countdown__label {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.cta-row {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+}
+.btn {
+  font-family: "Caveat", cursive;
+  font-size: 1.4rem;
+  font-weight: 700;
+  text-decoration: none;
+  color: var(--ink);
+  padding: 12px 30px;
+  border-radius: 50px 8px 50px 8px;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 6px 0 rgba(0, 0, 0, 0.25);
+  transition: transform 0.15s ease;
+}
+.btn:active {
+  transform: translateY(4px);
+  box-shadow: 0 2px 0 rgba(0, 0, 0, 0.25);
+}
+.btn--map {
+  background: var(--coral);
+  color: #fff;
+}
+.btn--ics {
+  background: var(--teal);
+  color: #fff;
+}
+
+.confetti-strip {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 90px;
+  background-image:
+    radial-gradient(circle at 8% 30%, var(--coral) 4px, transparent 5px),
+    radial-gradient(circle at 22% 65%, var(--teal) 3px, transparent 4px),
+    radial-gradient(circle at 38% 20%, var(--mustard) 5px, transparent 6px),
+    radial-gradient(circle at 52% 55%, var(--pink) 4px, transparent 5px),
+    radial-gradient(circle at 66% 25%, var(--coral) 3px, transparent 4px),
+    radial-gradient(circle at 80% 60%, var(--teal) 4px, transparent 5px),
+    radial-gradient(circle at 93% 20%, var(--mustard) 3px, transparent 4px),
+    radial-gradient(circle at 14% 85%, var(--pink) 3px, transparent 4px),
+    radial-gradient(circle at 60% 85%, var(--coral) 4px, transparent 5px);
+  background-repeat: repeat;
+  background-size: 140px 90px;
+  opacity: 0.8;
+  pointer-events: none;
+}
+
+.doodle {
+  position: absolute;
+  opacity: 0.85;
+  pointer-events: none;
+}
+.doodle--star1 {
+  top: 100px;
+  left: 12px;
+  width: 26px;
+  transform: rotate(-15deg);
+}
+.doodle--star2 {
+  top: 210px;
+  right: 14px;
+  width: 20px;
+  transform: rotate(20deg);
+}
+.doodle--heart {
+  bottom: 90px;
+  right: 10px;
+  width: 24px;
+  transform: rotate(10deg);
+}
+
+footer {
+  text-align: center;
+  font-family: "Caveat", cursive;
+  color: #f4e9d5;
+  margin-top: 18px;
+  font-size: 1.1rem;
+}
+
+@media (min-width: 540px) {
+  .board {
+    padding: 46px 40px 38px;
+  }
+  .title {
+    font-size: 2.2rem;
+  }
+  .title span {
+    font-size: 2.7rem;
+  }
+}

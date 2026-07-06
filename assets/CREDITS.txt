@@ -1,0 +1,11 @@
+Fonts (Google Fonts, OFL/Apache license, self-hosted):
+- Permanent Marker - Font Diner, Inc. - https://github.com/google/fonts/tree/main/apache/permanentmarker
+- Caveat - https://github.com/google/fonts/tree/main/ofl/caveat
+- Patrick Hand - Patrick Wagesreiter - https://github.com/google/fonts/tree/main/ofl/patrickhand
+
+Images (CC0, via Openverse api.openverse.org, source: rawpixel):
+- paper-texture.webp - "Old paper texture background" - rawpixel - CC0
+- corkboard.webp - "Cork board texture" - rawpixel - CC0
+- torn-frame.webp - "Torn paper hole frame clipart" - rawpixel - CC0
+
+Confetti effect is CSS-generated (radial-gradient dots), not a downloaded asset.
