@@ -1,11 +1,7 @@
-Fonts (Google Fonts, OFL/Apache license, self-hosted):
-- Permanent Marker - Font Diner, Inc. - https://github.com/google/fonts/tree/main/apache/permanentmarker
-- Caveat - https://github.com/google/fonts/tree/main/ofl/caveat
-- Patrick Hand - Patrick Wagesreiter - https://github.com/google/fonts/tree/main/ofl/patrickhand
+Fonts (Google Fonts, OFL license, self-hosted):
+- Press Start 2P - The Press Start 2P Project Authors - https://github.com/google/fonts/tree/main/ofl/pressstart2p
+- VT323 - The VT323 Project Authors - https://github.com/google/fonts/tree/main/ofl/vt323
 
-Images (CC0, via Openverse api.openverse.org, source: rawpixel):
-- paper-texture.webp - "Old paper texture background" - rawpixel - CC0
-- corkboard.webp - "Cork board texture" - rawpixel - CC0
-- torn-frame.webp - "Torn paper hole frame clipart" - rawpixel - CC0
-
-Confetti effect is CSS-generated (radial-gradient dots), not a downloaded asset.
+Graphics:
+- Pixel cake, map/calendar/invite icons, wallpaper gradient, star field, and window
+  chrome are all CSS/inline-SVG generated. No downloaded image assets.

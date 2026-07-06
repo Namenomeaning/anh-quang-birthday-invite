@@ -58,3 +58,4 @@ function downloadIcs() {
 updateCountdown();
 setInterval(updateCountdown, 1000);
 document.getElementById("addCalendar").addEventListener("click", downloadIcs);
+document.getElementById("addCalendarIcon").addEventListener("click", downloadIcs);
