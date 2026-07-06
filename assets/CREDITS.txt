@@ -1,6 +1,14 @@
 Fonts (Google Fonts, OFL license, self-hosted):
 - Press Start 2P - The Press Start 2P Project Authors - https://github.com/google/fonts/tree/main/ofl/pressstart2p
-- VT323 - The VT323 Project Authors - https://github.com/google/fonts/tree/main/ofl/vt323
+  (ASCII-only chrome: logo, window titles, "ANH QUANG" arcade title)
+- Chakra Petch - The Chakra Petch Project Authors - https://github.com/google/fonts/tree/main/ofl/chakrapetch
+  (all Vietnamese text — full Vietnamese diacritics support)
+- Handjet - The Handjet Project Authors - https://github.com/google/fonts/tree/main/ofl/handjet
+  (dot-matrix LED numerics: countdown + Winamp timer; Vietnamese-capable)
+
+Audio:
+- "Happy Birthday" melody (public domain) synthesized live as 8-bit square-wave
+  chiptune via the Web Audio API (js/chiptune-player.js). No audio file downloaded.
 
 Graphics:
 - Pixel cake, map/calendar/invite icons, wallpaper gradient, star field, and window

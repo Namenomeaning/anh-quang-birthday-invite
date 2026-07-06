@@ -63,22 +63,26 @@
     </div>
   </section>
 
-  <!-- Winamp-style player -->
-  <section class="win player" aria-hidden="true">
+  <!-- Winamp-style player (8-bit chiptune, Web Audio) -->
+  <section class="win player" id="player">
     <div class="win__bar">
       <h2>Winamp</h2>
       <div class="win__btns"><span>_</span><span>▢</span><span>x</span></div>
     </div>
     <div class="win__body">
       <div class="player__lcd">
-        <div class="player__time">3:20</div>
+        <div class="player__time" id="playerTime">0:00</div>
         <div class="player__meta">
-          <div class="player__track"><span>♪ Happy Birthday (Anh Quang Remix 2026) — 192kbps stereo ♪</span></div>
+          <div class="player__track"><span>♪ Happy Birthday — Anh Quang 8-bit Mix 2026 · nhấn ▶ để nghe ♪</span></div>
           <div class="player__eq"><i></i><i></i><i></i><i></i><i></i><i></i></div>
         </div>
       </div>
       <div class="player__transport">
-        <span>⏮</span><span>▶</span><span>⏸</span><span>⏹</span><span>⏭</span>
+        <button id="btnPrev" type="button" aria-label="Phát lại từ đầu">⏮</button>
+        <button id="btnPlay" type="button" aria-label="Phát nhạc" aria-pressed="false">▶</button>
+        <button id="btnPause" type="button" aria-label="Tạm dừng">⏸</button>
+        <button id="btnStop" type="button" aria-label="Dừng">⏹</button>
+        <button id="btnNext" type="button" aria-label="Bài kế (phát lại)">⏭</button>
       </div>
     </div>
   </section>
@@ -136,6 +140,7 @@
 
 </main>
 
+<script src="js/chiptune-player.js"></script>
 <script src="js/script.js"></script>
 </body>
 </html>
